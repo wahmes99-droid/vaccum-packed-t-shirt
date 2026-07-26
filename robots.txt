@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://vaccum-packed-t-shirt.wahmes99.workers.dev/sitemap.xml
